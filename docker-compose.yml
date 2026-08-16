@@ -1,0 +1,8 @@
+services:
+  landing_page:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    expose:
+      - "80"

@@ -1,0 +1,4 @@
+services:
+  landing_page:
+    ports:
+      - "127.0.0.1:${LANDING_PAGE_PORT:-8090}:80"
