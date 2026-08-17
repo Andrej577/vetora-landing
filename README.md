@@ -6,7 +6,7 @@ Samostalna statička Vetora landing stranica servirana preko nginx containera.
 
 ```powershell
 Copy-Item .env.example .env
-docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build
+docker compose -f compose.yaml -f compose_local.yaml up -d --build
 ```
 
 Stranica je dostupna na `http://localhost:8090`.
@@ -17,4 +17,4 @@ Stranica je dostupna na `http://localhost:8090`.
 
 ## Coolify
 
-Kreiraj zaseban Docker Compose resource, koristi `docker-compose.yml` i dodijeli domenu servisu `landing_page` na portu `80`. Nisu potrebne produkcijske ENV varijable.
+Kreiraj zaseban Docker Compose resource, postavi Base Directory na `/`, Docker Compose Location na `/compose.yaml` i dodijeli domenu servisu `landing_page` na portu `80`. `compose_local.yaml` koristi se samo lokalno. Nisu potrebne produkcijske ENV varijable.
